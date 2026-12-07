@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "busca-vizinho-simd-gpu",
+    "nome": "busca-vizinho-simd-gpu",
+    "url": "https://github.com/DonisMuris/busca-vizinho-simd-gpu",
+    "status": "publicado",
+    "descricao": "Benchmark de busca do vizinho mais próximo, grade com hash vs. kd-tree, da CPU à GPU. Acompanha artigo.",
+    "resultado": "kd-tree mais rápida em 38 de 40 configurações",
+    "stack": ["C++", "AVX2", "OpenMP", "CUDA", "Python"]
+  },
+  {
+    "slug": "cardex",
+    "nome": "Cardex",
+    "url": null,
+    "status": "em construção",
+    "descricao": "Scanner de cartas com visão computacional no dispositivo e galeria 3D.",
+    "resultado": null,
+    "stack": ["WebGL"]
+  }
+]

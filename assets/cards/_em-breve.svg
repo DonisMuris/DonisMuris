@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="270" viewBox="0 0 480 270" role="img" aria-label="Próximo projeto em breve">
+<title>Próximo projeto em breve</title>
+<style>
+.st{animation:pisca 4s ease-in-out infinite}
+@keyframes pisca{0%,100%{opacity:1}50%{opacity:.2}}
+.pulsa{animation:pulsa 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulsa{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.35)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.traco{stroke:#c7d2fe;stroke-opacity:.5;stroke-width:1.1;stroke-linecap:round;stroke-dashoffset:0;animation:desenha 1.4s ease-out backwards}@keyframes desenha{from{stroke-dashoffset:var(--c)}}</style>
+<defs><radialGradient id="halo"><stop offset="0" stop-color="#ffd27a" stop-opacity=".9"/><stop offset=".35" stop-color="#ffd27a" stop-opacity=".25"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient><clipPath id="c"><rect width="480" height="270" rx="18"/></clipPath></defs>
+<g clip-path="url(#c)">
+<rect width="480" height="270" fill="#070b1f" fill-opacity=".85"/>
+<circle cx="471.8" cy="254.9" r="0.59" fill="#eef1ff" fill-opacity="0.33" class="st" style="animation-duration:5.24s;animation-delay:-2.51s"/>
+<circle cx="449.6" cy="170.6" r="0.35" fill="#c7d2fe" fill-opacity="0.73" class="st" style="animation-duration:4.59s;animation-delay:-1.20s"/>
+<circle cx="377.9" cy="15" r="0.36" fill="#c7d2fe" fill-opacity="0.48"/>
+<circle cx="60.6" cy="254.2" r="0.44" fill="#eef1ff" fill-opacity="0.34" class="st" style="animation-duration:4.13s;animation-delay:-0.58s"/>
+<circle cx="69" cy="47" r="0.35" fill="#eef1ff" fill-opacity="0.40"/>
+<circle cx="153.2" cy="134.8" r="0.36" fill="#eef1ff" fill-opacity="0.48" class="st" style="animation-duration:2.79s;animation-delay:-1.73s"/>
+<circle cx="281.1" cy="12.9" r="0.36" fill="#c7d2fe" fill-opacity="0.58" class="st" style="animation-duration:5.75s;animation-delay:-3.21s"/>
+<circle cx="87" cy="10.1" r="0.39" fill="#c7d2fe" fill-opacity="0.90" class="st" style="animation-duration:5.91s;animation-delay:-1.36s"/>
+<circle cx="345.6" cy="28.6" r="0.63" fill="#eef1ff" fill-opacity="0.52" class="st" style="animation-duration:4.25s;animation-delay:-5.75s"/>
+<circle cx="423.6" cy="113.7" r="0.99" fill="#eef1ff" fill-opacity="0.35"/>
+<circle cx="419.8" cy="212.8" r="0.48" fill="#eef1ff" fill-opacity="0.95" class="st" style="animation-duration:3.66s;animation-delay:-5.81s"/>
+<circle cx="396.6" cy="43" r="0.40" fill="#c7d2fe" fill-opacity="0.77" class="st" style="animation-duration:3.85s;animation-delay:-1.19s"/>
+<circle cx="2.1" cy="95.9" r="0.37" fill="#eef1ff" fill-opacity="0.90"/>
+<circle cx="125.3" cy="112.5" r="0.71" fill="#c7d2fe" fill-opacity="0.79"/>
+<circle cx="165.9" cy="108" r="0.35" fill="#eef1ff" fill-opacity="0.67" class="st" style="animation-duration:6.30s;animation-delay:-5.87s"/>
+<circle cx="475.4" cy="138" r="0.79" fill="#eef1ff" fill-opacity="0.95"/>
+<circle cx="354.7" cy="126.4" r="0.48" fill="#eef1ff" fill-opacity="0.73" class="st" style="animation-duration:2.58s;animation-delay:-0.63s"/>
+<circle cx="147.6" cy="156.7" r="1.10" fill="#eef1ff" fill-opacity="0.59"/>
+<circle cx="300.7" cy="191.9" r="0.51" fill="#eef1ff" fill-opacity="0.44"/>
+<circle cx="380.9" cy="107.6" r="0.35" fill="#eef1ff" fill-opacity="0.62"/>
+<circle cx="432.8" cy="234.3" r="0.63" fill="#ffd27a" fill-opacity="0.57"/>
+<circle cx="85.8" cy="67.5" r="0.37" fill="#c7d2fe" fill-opacity="0.70" class="st" style="animation-duration:6.15s;animation-delay:-5.99s"/>
+<circle cx="274.9" cy="169" r="1.00" fill="#eef1ff" fill-opacity="0.77" class="st" style="animation-duration:6.49s;animation-delay:-3.14s"/>
+<circle cx="55.1" cy="215" r="0.35" fill="#eef1ff" fill-opacity="0.76" class="st" style="animation-duration:4.63s;animation-delay:-3.80s"/>
+<circle cx="279.8" cy="111.8" r="0.35" fill="#eef1ff" fill-opacity="0.71" class="st" style="animation-duration:2.69s;animation-delay:-3.07s"/>
+<circle cx="266.5" cy="78.9" r="0.85" fill="#c7d2fe" fill-opacity="0.34" class="st" style="animation-duration:3.25s;animation-delay:-2.91s"/>
+<circle cx="130.9" cy="177.3" r="0.35" fill="#ffd27a" fill-opacity="0.94" class="st" style="animation-duration:3.91s;animation-delay:-5.76s"/>
+<circle cx="256.8" cy="200.7" r="0.35" fill="#eef1ff" fill-opacity="0.39" class="st" style="animation-duration:2.85s;animation-delay:-4.56s"/>
+<circle cx="310.4" cy="45" r="0.91" fill="#eef1ff" fill-opacity="0.80" class="st" style="animation-duration:2.71s;animation-delay:-2.05s"/>
+<circle cx="300" cy="50.8" r="0.35" fill="#c7d2fe" fill-opacity="0.38" class="st" style="animation-duration:4.58s;animation-delay:-5.58s"/>
+<g opacity=".7"><line x1="356.6" y1="92" x2="406.4" y2="100.2" class="traco" stroke-dasharray="50.5" style="--c:50.5;animation-delay:0.30s"/>
+<line x1="406.4" y1="100.2" x2="432.6" y2="144.6" class="traco" stroke-dasharray="51.6" style="--c:51.6;animation-delay:0.65s"/>
+<line x1="356.6" y1="92" x2="301.1" y2="92.6" class="traco" stroke-dasharray="55.5" style="--c:55.5;animation-delay:1.00s"/>
+<line x1="356.6" y1="92" x2="353.6" y2="169.5" class="traco" stroke-dasharray="77.5" style="--c:77.5;animation-delay:1.35s"/>
+<line x1="353.6" y1="169.5" x2="375.4" y2="210.1" class="traco" stroke-dasharray="46.1" style="--c:46.1;animation-delay:1.70s"/>
+<circle cx="356.6" cy="92" r="13.4" fill="url(#halo)" opacity=".55"/>
+<circle cx="356.6" cy="92" r="3" fill="#ffd27a" class="pulsa" style="animation-delay:-1.60s"/>
+<circle cx="406.4" cy="100.2" r="10.6" fill="url(#halo)" opacity=".55"/>
+<circle cx="406.4" cy="100.2" r="2.4" fill="#ffd27a" class="pulsa" style="animation-delay:-2.70s"/>
+<circle cx="353.6" cy="169.5" r="11.4" fill="url(#halo)" opacity=".55"/>
+<circle cx="353.6" cy="169.5" r="2.5" fill="#ffd27a" class="pulsa" style="animation-delay:-2.93s"/>
+<circle cx="375.4" cy="210.1" r="10" fill="url(#halo)" opacity=".55"/>
+<circle cx="375.4" cy="210.1" r="2.2" fill="#ffd27a" class="pulsa" style="animation-delay:-0.65s"/>
+<circle cx="432.6" cy="144.6" r="13.1" fill="url(#halo)" opacity=".55"/>
+<circle cx="432.6" cy="144.6" r="2.9" fill="#ffd27a" class="pulsa" style="animation-delay:-0.48s"/>
+<circle cx="301.1" cy="92.6" r="12.4" fill="url(#halo)" opacity=".55"/>
+<circle cx="301.1" cy="92.6" r="2.8" fill="#ffd27a" class="pulsa" style="animation-delay:-1.79s"/></g>
+</g>
+<rect x="1" y="1" width="478" height="268" rx="17" fill="none" stroke="#2b3274" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="36" y="128" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#a9b1d6">Próximo projeto</text>
+<text x="36" y="156" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#a9b1d6" fill-opacity=".7">em breve</text>
+</svg>

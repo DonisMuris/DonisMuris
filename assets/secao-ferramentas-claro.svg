@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="70" viewBox="0 0 1200 70" role="img" aria-label="Ferramentas e conhecimentos">
+<title>Ferramentas e conhecimentos</title>
+<style>
+.st{animation:pisca 4s ease-in-out infinite}
+@keyframes pisca{0%,100%{opacity:1}50%{opacity:.2}}
+.pulsa{animation:pulsa 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulsa{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.35)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="le" x1="0" x2="1"><stop offset="0" stop-color="#7c6cff" stop-opacity="0"/><stop offset="1" stop-color="#7c6cff"/></linearGradient>
+<linearGradient id="ld" x1="0" x2="1"><stop offset="0" stop-color="#7c6cff"/><stop offset="1" stop-color="#7c6cff" stop-opacity="0"/></linearGradient>
+</defs>
+<circle cx="718" cy="48.1" r="0.70" fill="#ffd27a" fill-opacity="0.38" class="st" style="animation-duration:4.36s;animation-delay:-5.66s"/>
+<circle cx="743" cy="56.6" r="0.35" fill="#eef1ff" fill-opacity="0.25" class="st" style="animation-duration:2.91s;animation-delay:-1.50s"/>
+<circle cx="821.9" cy="30" r="0.36" fill="#c7d2fe" fill-opacity="0.36" class="st" style="animation-duration:5.69s;animation-delay:-0.83s"/>
+<circle cx="712.8" cy="14.8" r="0.35" fill="#eef1ff" fill-opacity="0.36"/>
+<circle cx="1041.7" cy="17" r="0.35" fill="#eef1ff" fill-opacity="0.52" class="st" style="animation-duration:5.21s;animation-delay:-1.23s"/>
+<circle cx="1023.3" cy="45.3" r="1.21" fill="#eef1ff" fill-opacity="0.93" class="st" style="animation-duration:4.16s;animation-delay:-5.61s"/>
+<circle cx="373.3" cy="25.9" r="0.70" fill="#eef1ff" fill-opacity="0.28" class="st" style="animation-duration:3.92s;animation-delay:-1.84s"/>
+<circle cx="788.6" cy="18" r="0.45" fill="#eef1ff" fill-opacity="0.17"/>
+<circle cx="142" cy="48.5" r="0.92" fill="#c7d2fe" fill-opacity="0.31" class="st" style="animation-duration:4.81s;animation-delay:-0.05s"/>
+<circle cx="164.9" cy="17.8" r="1.18" fill="#eef1ff" fill-opacity="0.44"/>
+<circle cx="1024.4" cy="26.6" r="0.39" fill="#c7d2fe" fill-opacity="0.67" class="st" style="animation-duration:5.49s;animation-delay:-4.78s"/>
+<circle cx="945.3" cy="10" r="1.15" fill="#eef1ff" fill-opacity="0.36" class="st" style="animation-duration:3.95s;animation-delay:-0.89s"/>
+<circle cx="384.6" cy="45.9" r="0.35" fill="#eef1ff" fill-opacity="0.31" class="st" style="animation-duration:2.81s;animation-delay:-0.89s"/>
+<circle cx="781.6" cy="61.8" r="0.35" fill="#ffd27a" fill-opacity="0.13"/>
+<circle cx="150.6" cy="48" r="0.39" fill="#c7d2fe" fill-opacity="0.48" class="st" style="animation-duration:6.42s;animation-delay:-3.83s"/>
+<circle cx="889.6" cy="26" r="0.36" fill="#eef1ff" fill-opacity="0.99" class="st" style="animation-duration:5.65s;animation-delay:-0.64s"/>
+<circle cx="537.2" cy="16.1" r="0.70" fill="#c7d2fe" fill-opacity="0.20"/>
+<circle cx="715.6" cy="17.1" r="0.49" fill="#eef1ff" fill-opacity="0.39" class="st" style="animation-duration:3.66s;animation-delay:-2.42s"/>
+<circle cx="260.6" cy="28.4" r="1.27" fill="#c7d2fe" fill-opacity="0.97"/>
+<circle cx="292.9" cy="34.6" r="0.48" fill="#ffd27a" fill-opacity="0.68" class="st" style="animation-duration:5.64s;animation-delay:-4.65s"/>
+<circle cx="786.8" cy="43.9" r="0.70" fill="#eef1ff" fill-opacity="0.22"/>
+<circle cx="374.3" cy="61" r="0.70" fill="#eef1ff" fill-opacity="0.39" class="st" style="animation-duration:4.82s;animation-delay:-0.07s"/>
+<circle cx="645.1" cy="21.5" r="0.64" fill="#ffd27a" fill-opacity="0.25" class="st" style="animation-duration:5.69s;animation-delay:-2.09s"/>
+<circle cx="738.3" cy="47.8" r="0.70" fill="#eef1ff" fill-opacity="0.22"/>
+<circle cx="780.8" cy="60.7" r="0.70" fill="#ffd27a" fill-opacity="0.27"/>
+<circle cx="310.7" cy="27.5" r="0.94" fill="#eef1ff" fill-opacity="0.50"/>
+<rect x="140" y="34.5" width="163.8" height="1" fill="url(#le)"/>
+<rect x="896.2" y="34.5" width="163.8" height="1" fill="url(#ld)"/>
+<path d="M321.8 28 Q323.3 33.5 328.8 35 Q323.3 36.5 321.8 42 Q320.2 36.5 314.8 35 Q320.2 33.5 321.8 28Z" fill="#ffd27a" class="pulsa"/>
+<path d="M878.2 28 Q879.8 33.5 885.2 35 Q879.8 36.5 878.2 42 Q876.7 36.5 871.2 35 Q876.7 33.5 878.2 28Z" fill="#ffd27a" class="pulsa" style="animation-delay:-1.6s"/>
+<text x="600" y="42" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="700" fill="#141a45" letter-spacing="5">FERRAMENTAS E CONHECIMENTOS</text>
+</svg>

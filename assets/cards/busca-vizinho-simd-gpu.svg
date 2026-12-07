@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="270" viewBox="0 0 480 270" role="img" aria-label="busca-vizinho-simd-gpu">
+<title>busca-vizinho-simd-gpu</title>
+<style>
+.st{animation:pisca 4s ease-in-out infinite}
+@keyframes pisca{0%,100%{opacity:1}50%{opacity:.2}}
+.pulsa{animation:pulsa 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulsa{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.35)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.seta{animation:seta 2.4s ease-in-out infinite}@keyframes seta{50%{transform:translate(3px,-3px)}}</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#141a45"/><stop offset="1" stop-color="#0a0e27"/></linearGradient>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c6cff" stop-opacity=".8"/><stop offset=".5" stop-color="#2b3274" stop-opacity=".6"/><stop offset="1" stop-color="#38bdf8" stop-opacity=".55"/></linearGradient>
+<radialGradient id="brilho" cx="1" cy="0" r="1"><stop offset="0" stop-color="#7c6cff" stop-opacity=".28"/><stop offset="1" stop-color="#7c6cff" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="480" height="270" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="480" height="270" fill="url(#bg)"/>
+<rect width="480" height="270" fill="url(#brilho)"/>
+<circle cx="69.9" cy="122.8" r="0.70" fill="#eef1ff" fill-opacity="0.32" class="st" style="animation-duration:5.70s;animation-delay:-3.20s"/>
+<circle cx="38.5" cy="123.1" r="0.35" fill="#eef1ff" fill-opacity="0.38" class="st" style="animation-duration:3.74s;animation-delay:-4.61s"/>
+<circle cx="97.9" cy="48.2" r="0.36" fill="#c7d2fe" fill-opacity="0.54"/>
+<circle cx="101.2" cy="258.1" r="0.53" fill="#c7d2fe" fill-opacity="0.93" class="st" style="animation-duration:5.09s;animation-delay:-0.74s"/>
+<circle cx="2.7" cy="106.8" r="0.84" fill="#eef1ff" fill-opacity="0.70" class="st" style="animation-duration:2.60s;animation-delay:-3.99s"/>
+<circle cx="465.7" cy="215.8" r="1.17" fill="#ffd27a" fill-opacity="0.57"/>
+<circle cx="25.2" cy="66.7" r="0.60" fill="#eef1ff" fill-opacity="0.38"/>
+<circle cx="162.6" cy="184.1" r="0.52" fill="#c7d2fe" fill-opacity="0.38" class="st" style="animation-duration:2.75s;animation-delay:-0.61s"/>
+<circle cx="144" cy="117.3" r="0.36" fill="#c7d2fe" fill-opacity="0.35"/>
+<circle cx="246.5" cy="133.2" r="0.56" fill="#eef1ff" fill-opacity="0.16" class="st" style="animation-duration:5.52s;animation-delay:-4.24s"/>
+<circle cx="58.1" cy="13.7" r="0.57" fill="#eef1ff" fill-opacity="0.45" class="st" style="animation-duration:3.37s;animation-delay:-4.83s"/>
+<circle cx="349.1" cy="96.5" r="0.45" fill="#c7d2fe" fill-opacity="0.31" class="st" style="animation-duration:4.60s;animation-delay:-4.32s"/>
+<circle cx="100.4" cy="105.3" r="0.70" fill="#eef1ff" fill-opacity="0.23" class="st" style="animation-duration:5.14s;animation-delay:-2.86s"/>
+<circle cx="261.6" cy="189.2" r="0.35" fill="#eef1ff" fill-opacity="0.34"/>
+<circle cx="448.3" cy="42.5" r="0.35" fill="#eef1ff" fill-opacity="0.45" class="st" style="animation-duration:2.77s;animation-delay:-5.67s"/>
+<circle cx="193" cy="145.9" r="0.46" fill="#c7d2fe" fill-opacity="0.22" class="st" style="animation-duration:4.93s;animation-delay:-5.14s"/>
+<circle cx="200.5" cy="223.1" r="0.70" fill="#eef1ff" fill-opacity="0.14"/>
+<circle cx="192.4" cy="70.3" r="0.70" fill="#eef1ff" fill-opacity="0.17" class="st" style="animation-duration:3.59s;animation-delay:-1.63s"/>
+<circle cx="146.1" cy="252.9" r="1.38" fill="#eef1ff" fill-opacity="0.69" class="st" style="animation-duration:5.11s;animation-delay:-1.32s"/>
+<circle cx="309.2" cy="195.9" r="0.35" fill="#eef1ff" fill-opacity="0.14" class="st" style="animation-duration:6.06s;animation-delay:-0.20s"/>
+<circle cx="369.8" cy="244.2" r="0.35" fill="#eef1ff" fill-opacity="0.31"/>
+<circle cx="265.9" cy="42.9" r="0.71" fill="#eef1ff" fill-opacity="0.78"/>
+<circle cx="243.5" cy="47.1" r="0.41" fill="#eef1ff" fill-opacity="0.61"/>
+<circle cx="288.5" cy="155.7" r="0.70" fill="#c7d2fe" fill-opacity="0.14" class="st" style="animation-duration:3.04s;animation-delay:-3.51s"/>
+<circle cx="280.5" cy="30" r="0.38" fill="#eef1ff" fill-opacity="0.90" class="st" style="animation-duration:5.71s;animation-delay:-2.58s"/>
+<circle cx="168.7" cy="261.2" r="0.35" fill="#c7d2fe" fill-opacity="0.94" class="st" style="animation-duration:3.12s;animation-delay:-0.64s"/>
+<circle cx="42.5" cy="168.8" r="0.35" fill="#eef1ff" fill-opacity="0.28" class="st" style="animation-duration:5.54s;animation-delay:-3.51s"/>
+<circle cx="81.7" cy="256.5" r="0.77" fill="#eef1ff" fill-opacity="0.57" class="st" style="animation-duration:4.44s;animation-delay:-1.94s"/>
+<circle cx="323.2" cy="239.4" r="0.46" fill="#eef1ff" fill-opacity="0.35"/>
+<circle cx="374.3" cy="94" r="0.35" fill="#ffd27a" fill-opacity="0.12" class="st" style="animation-duration:2.86s;animation-delay:-2.82s"/>
+<circle cx="425.1" cy="199.1" r="0.40" fill="#c7d2fe" fill-opacity="0.25" class="st" style="animation-duration:6.11s;animation-delay:-5.11s"/>
+<circle cx="282.3" cy="7.9" r="0.50" fill="#eef1ff" fill-opacity="0.97"/>
+<circle cx="19" cy="156.2" r="0.36" fill="#eef1ff" fill-opacity="0.99" class="st" style="animation-duration:3.97s;animation-delay:-1.93s"/>
+<circle cx="301.1" cy="28" r="0.38" fill="#c7d2fe" fill-opacity="0.91"/>
+</g>
+<rect x=".75" y=".75" width="478.5" height="268.5" rx="17.5" fill="none" stroke="url(#bd)" stroke-width="1.5"/>
+<rect x="28" y="24" width="111.39999999999999" height="24" rx="12" fill="#38bdf8" fill-opacity=".1" stroke="#38bdf8" stroke-opacity=".5"/>
+<circle cx="42" cy="36" r="3.5" fill="#38bdf8" class="pulsa"/>
+<text x="53" y="40.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#38bdf8" letter-spacing="1.2">PUBLICADO</text>
+<g stroke="#a9b1d6" stroke-width="1.8" stroke-linecap="round" fill="none" class="seta"><path d="M438 46 L452 32"/><path d="M442 32 H452 V42"/></g>
+<text x="28" y="94" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="700" fill="#eef1ff">busca-vizinho-simd-gpu</text>
+<text x="28" y="124" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#a9b1d6">Benchmark de busca do vizinho mais próximo, grade com</text>
+<text x="28" y="145" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#a9b1d6">hash vs. kd-tree, da CPU à GPU. Acompanha artigo.</text>
+<path d="M35 163 Q36.3 167.7 41 169 Q36.3 170.3 35 175 Q33.7 170.3 29 169 Q33.7 167.7 35 163Z" fill="#ffd27a" class="pulsa"/><text x="48" y="174" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#ffd27a">kd-tree mais rápida em 38 de 40 configurações</text>
+<rect x="28" y="222" width="44.8" height="26" rx="13" fill="#7c6cff" fill-opacity=".14" stroke="#7c6cff" stroke-opacity=".45"/><text x="50.4" y="239.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#c7d2fe">C++</text>
+<rect x="80.8" y="222" width="52.4" height="26" rx="13" fill="#7c6cff" fill-opacity=".14" stroke="#7c6cff" stroke-opacity=".45"/><text x="107" y="239.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#c7d2fe">AVX2</text>
+<rect x="141.2" y="222" width="67.6" height="26" rx="13" fill="#7c6cff" fill-opacity=".14" stroke="#7c6cff" stroke-opacity=".45"/><text x="175" y="239.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#c7d2fe">OpenMP</text>
+<rect x="216.8" y="222" width="52.4" height="26" rx="13" fill="#7c6cff" fill-opacity=".14" stroke="#7c6cff" stroke-opacity=".45"/><text x="243" y="239.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#c7d2fe">CUDA</text>
+<rect x="277.2" y="222" width="67.6" height="26" rx="13" fill="#7c6cff" fill-opacity=".14" stroke="#7c6cff" stroke-opacity=".45"/><text x="311" y="239.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#c7d2fe">Python</text>
+</svg>

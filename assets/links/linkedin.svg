@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="121" height="40" viewBox="0 0 121 40" role="img" aria-label="LinkedIn">
+<title>LinkedIn</title>
+<style>
+.st{animation:pisca 4s ease-in-out infinite}
+@keyframes pisca{0%,100%{opacity:1}50%{opacity:.2}}
+.pulsa{animation:pulsa 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulsa{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.35)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#141a45"/><stop offset="1" stop-color="#0a0e27"/></linearGradient>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c6cff" stop-opacity=".8"/><stop offset="1" stop-color="#38bdf8" stop-opacity=".55"/></linearGradient>
+</defs>
+<rect x=".75" y=".75" width="119.5" height="38.5" rx="19.25" fill="url(#bg)" stroke="url(#bd)" stroke-width="1.5"/>
+<path d="M22 14 Q23.3 18.7 28 20 Q23.3 21.3 22 26 Q20.7 21.3 16 20 Q20.7 18.7 22 14Z" fill="#ffd27a" class="pulsa"/>
+<text x="36" y="25" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#eef1ff" letter-spacing=".5">LinkedIn</text>
+</svg>

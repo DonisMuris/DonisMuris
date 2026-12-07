@@ -1,0 +1,6 @@
+[
+  {"area": "Dados", "itens": ["Python", "SQL", "Pandas", "DuckDB", "ETL", "Governança de Dados"]},
+  {"area": "Visualização", "itens": ["Power BI", "DAX", "Power Query", "Qlik Sense", "QlikView", "D3.js"]},
+  {"area": "Imagem e 3D", "itens": ["OpenCV", "PyTorch", "Open3D", "Metashape", "MVS", "NeRF", "Gaussian Splatting"]},
+  {"area": "Desempenho e gráficos", "itens": ["C++", "CUDA", "Unreal Engine 5", "Three.js"]}
+]

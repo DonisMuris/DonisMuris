@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="70" viewBox="0 0 1200 70" role="img" aria-label="Portfólio">
-<title>Portfólio</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="70" viewBox="0 0 1200 70" role="img" aria-label="Projetos">
+<title>Projetos</title>
 <style>
 .st{animation:pisca 4s ease-in-out infinite}
 @keyframes pisca{0%,100%{opacity:1}50%{opacity:.2}}
@@ -37,9 +37,9 @@
 <circle cx="949.2" cy="26.4" r="0.89" fill="#eef1ff" fill-opacity="0.36" class="st" style="animation-duration:4.19s;animation-delay:-3.11s"/>
 <circle cx="936" cy="33.1" r="0.59" fill="#c7d2fe" fill-opacity="0.50" class="st" style="animation-duration:4.15s;animation-delay:-1.20s"/>
 <circle cx="578.3" cy="53" r="0.58" fill="#ffd27a" fill-opacity="0.26"/>
-<rect x="140" y="34.5" width="321.2" height="1" fill="url(#le)"/>
-<rect x="738.8" y="34.5" width="321.2" height="1" fill="url(#ld)"/>
-<path d="M479.2 28 Q480.8 33.5 486.2 35 Q480.8 36.5 479.2 42 Q477.7 36.5 472.2 35 Q477.7 33.5 479.2 28Z" fill="#ffd27a" class="pulsa"/>
-<path d="M720.8 28 Q722.3 33.5 727.8 35 Q722.3 36.5 720.8 42 Q719.2 36.5 713.8 35 Q719.2 33.5 720.8 28Z" fill="#ffd27a" class="pulsa" style="animation-delay:-1.6s"/>
-<text x="600" y="42" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="700" fill="#eef1ff" letter-spacing="5">PORTFÓLIO</text>
+<rect x="140" y="34.5" width="330" height="1" fill="url(#le)"/>
+<rect x="730" y="34.5" width="330" height="1" fill="url(#ld)"/>
+<path d="M488 28 Q489.5 33.5 495 35 Q489.5 36.5 488 42 Q486.5 36.5 481 35 Q486.5 33.5 488 28Z" fill="#ffd27a" class="pulsa"/>
+<path d="M712 28 Q713.5 33.5 719 35 Q713.5 36.5 712 42 Q710.5 36.5 705 35 Q710.5 33.5 712 28Z" fill="#ffd27a" class="pulsa" style="animation-delay:-1.6s"/>
+<text x="600" y="42" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="700" fill="#eef1ff" letter-spacing="5">PROJETOS</text>
 </svg>

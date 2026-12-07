@@ -3,6 +3,7 @@
 Uso: python scripts/gerar.py
 
 Para adicionar um trabalho, inclua um item em projetos.json e rode o script.
+As ferramentas ficam em ferramentas.json.
 """
 
 import json
@@ -10,6 +11,7 @@ import math
 import random
 import re
 import textwrap
+import unicodedata
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -326,6 +328,116 @@ def cartao(p, semente):
     return svg(w, h, corpo, css, p["nome"])
 
 
+def fundo_cartao(w, h, rng, apagar):
+    """Fundo, brilho, estrelas e borda comuns a todos os cartões."""
+    defs = f"""<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{INDIGO}"/><stop offset="1" stop-color="#0a0e27"/></linearGradient>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{VIOLETA}" stop-opacity=".8"/><stop offset=".5" stop-color="{BORDA}" stop-opacity=".6"/><stop offset="1" stop-color="{CIANO}" stop-opacity=".55"/></linearGradient>
+<radialGradient id="brilho" cx="1" cy="0" r="1"><stop offset="0" stop-color="{VIOLETA}" stop-opacity=".28"/><stop offset="1" stop-color="{VIOLETA}" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="{w}" height="{h}" rx="18"/></clipPath>
+</defs>"""
+    return f"""{defs}
+<g clip-path="url(#c)">
+<rect width="{w}" height="{h}" fill="url(#bg)"/>
+<rect width="{w}" height="{h}" fill="url(#brilho)"/>
+{estrelas(rng, max(12, w * h // 3800), 0, 0, w, h, apagar=apagar, rmax=1.4)}
+</g>
+<rect x=".75" y=".75" width="{w - 1.5}" height="{h - 1.5}" rx="17.5" fill="none" stroke="url(#bd)" stroke-width="1.5"/>"""
+
+
+def linhas_de_chips(itens, largura):
+    linhas, atual, usado = [], [], 0.0
+    for item in itens:
+        cw = chip_largura(item)
+        if atual and usado + cw > largura:
+            linhas.append(atual)
+            atual, usado = [], 0.0
+        atual.append(item)
+        usado += cw + 8
+    if atual:
+        linhas.append(atual)
+    return linhas
+
+
+def cartao_area(area, itens, h):
+    w = 480
+    rng = random.Random(sum(map(ord, area)))
+    chips, y = [], 82
+    for linha in linhas_de_chips(itens, w - 56):
+        x = 28.0
+        for item in linha:
+            cw = chip_largura(item)
+            chips.append(
+                f'<rect x="{f(x)}" y="{y}" width="{f(cw)}" height="26" rx="13" fill="{VIOLETA}" fill-opacity=".14" stroke="{VIOLETA}" stroke-opacity=".45"/>'
+                f'<text x="{f(x + cw / 2)}" y="{y + 17.5}" text-anchor="middle" font-family="{FONTE}" font-size="12.5" font-weight="600" fill="{LILAS}">{escape(item)}</text>'
+            )
+            x += cw + 8
+        y += 36
+    corpo = f"""{fundo_cartao(w, h, rng, apagar=(20, 20, 460, h - 14))}
+{faisca(36, 44, 7)}
+<text x="52" y="51" font-family="{FONTE}" font-size="20" font-weight="700" fill="{TEXTO}">{escape(area)}</text>
+{chr(10).join(chips)}"""
+    return svg(w, h, corpo, titulo=f"{area}: {', '.join(itens)}")
+
+
+def altura_areas(areas):
+    linhas = max(len(linhas_de_chips(a["itens"], 480 - 56)) for a in areas)
+    return 82 + linhas * 36 + 14
+
+
+LINKS = [
+    ("linkedin", "LinkedIn", "https://linkedin.com/in/danilomsilva"),
+    ("email", "E-mail", "mailto:silvadanilomurilo@gmail.com"),
+    ("linktree", "Linktree", "https://linktr.ee/DaniloMSilva"),
+]
+
+
+def botao_link(rotulo):
+    w, h = int(len(rotulo) * 8.4 + 54), 40
+    corpo = f"""<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{INDIGO}"/><stop offset="1" stop-color="#0a0e27"/></linearGradient>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{VIOLETA}" stop-opacity=".8"/><stop offset="1" stop-color="{CIANO}" stop-opacity=".55"/></linearGradient>
+</defs>
+<rect x=".75" y=".75" width="{w - 1.5}" height="{h - 1.5}" rx="19.25" fill="url(#bg)" stroke="url(#bd)" stroke-width="1.5"/>
+{faisca(22, 20, 6)}
+<text x="36" y="25" font-family="{FONTE}" font-size="14" font-weight="600" fill="{TEXTO}" letter-spacing=".5">{escape(rotulo)}</text>"""
+    return svg(w, h, corpo, titulo=rotulo)
+
+
+def ferramentas_md(areas):
+    linhas = ['<p align="center">']
+    for a in areas:
+        alt = escape(f"{a['area']}: {', '.join(a['itens'])}", {'"': "&quot;"})
+        linhas.append(f'  <img src="assets/ferramentas/{slug(a["area"])}.svg" width="49%" alt="{alt}"/>')
+    linhas.append("</p>")
+    return "\n".join(linhas)
+
+
+def links_md():
+    itens = [
+        f'  <a href="{url}"><img src="assets/links/{s}.svg" height="40" alt="{escape(rot)}"/></a>'
+        for s, rot, url in LINKS
+    ]
+    return '<p align="center">\n' + "\n".join(itens) + "\n</p>"
+
+
+def slug(texto):
+    t = unicodedata.normalize("NFKD", texto).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
+
+
+def substituir(texto, marcador, conteudo):
+    novo, n = re.subn(
+        rf"(<!-- {marcador}:inicio -->).*?(<!-- {marcador}:fim -->)",
+        lambda m: f"{m.group(1)}\n{conteudo}\n{m.group(2)}",
+        texto,
+        flags=re.S,
+    )
+    if n != 1:
+        raise SystemExit(f"README.md precisa ter os marcadores <!-- {marcador}:inicio --> e <!-- {marcador}:fim -->")
+    return novo
+
+
 def cartao_em_breve():
     w, h = 480, 270
     rng = random.Random(99)
@@ -361,9 +473,9 @@ def main():
 
     arquivos = {
         ASSETS / "cabecalho.svg": cabecalho(),
-        ASSETS / "secao-portfolio.svg": secao("Portfólio", 3),
+        ASSETS / "secao-projetos.svg": secao("Projetos", 3),
         ASSETS / "secao-ferramentas.svg": secao("Ferramentas e conhecimentos", 5),
-        ASSETS / "secao-portfolio-claro.svg": secao("Portfólio", 3, claro=True),
+        ASSETS / "secao-projetos-claro.svg": secao("Projetos", 3, claro=True),
         ASSETS / "secao-ferramentas-claro.svg": secao("Ferramentas e conhecimentos", 5, claro=True),
         ASSETS / "rodape.svg": rodape(),
         cards / "_em-breve.svg": cartao_em_breve(),
@@ -371,23 +483,27 @@ def main():
     for i, p in enumerate(projetos):
         arquivos[cards / f"{p['slug']}.svg"] = cartao(p, 100 + i)
 
+    areas = json.loads((RAIZ / "ferramentas.json").read_text(encoding="utf-8"))
+    h_area = altura_areas(areas)
+    for a in areas:
+        arquivos[ASSETS / "ferramentas" / f"{slug(a['area'])}.svg"] = cartao_area(a["area"], a["itens"], h_area)
+    for s, rotulo, _ in LINKS:
+        arquivos[ASSETS / "links" / f"{s}.svg"] = botao_link(rotulo)
+
     esperados = set(arquivos)
-    for antigo in cards.glob("*.svg"):
-        if antigo not in esperados:
-            antigo.unlink()
+    for pasta in ("cards", "ferramentas", "links"):
+        (ASSETS / pasta).mkdir(parents=True, exist_ok=True)
+        for antigo in (ASSETS / pasta).glob("*.svg"):
+            if antigo not in esperados:
+                antigo.unlink()
     for caminho, conteudo in arquivos.items():
         caminho.write_text(conteudo, encoding="utf-8", newline="\n")
 
     texto = README.read_text(encoding="utf-8")
-    novo, n = re.subn(
-        r"(<!-- portfolio:inicio -->).*?(<!-- portfolio:fim -->)",
-        lambda m: f"{m.group(1)}\n{portfolio_md(projetos)}\n{m.group(2)}",
-        texto,
-        flags=re.S,
-    )
-    if n != 1:
-        raise SystemExit("README.md precisa ter os marcadores <!-- portfolio:inicio --> e <!-- portfolio:fim -->")
-    README.write_text(novo, encoding="utf-8", newline="\n")
+    texto = substituir(texto, "links", links_md())
+    texto = substituir(texto, "portfolio", portfolio_md(projetos))
+    texto = substituir(texto, "ferramentas", ferramentas_md(areas))
+    README.write_text(texto, encoding="utf-8", newline="\n")
     print(f"{len(arquivos)} imagens geradas, {len(projetos)} projetos no README.")
 
 

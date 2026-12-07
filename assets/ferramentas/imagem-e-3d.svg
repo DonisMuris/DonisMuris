@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="168" viewBox="0 0 480 168" role="img" aria-label="Imagem e 3D: OpenCV, PyTorch, Open3D, Metashape, MVS, NeRF, Gaussian Splatting">
+<title>Imagem e 3D: OpenCV, PyTorch, Open3D, Metashape, MVS, NeRF, Gaussian Splatting</title>
+<style>
+.st{animation:pisca 4s ease-in-out infinite}
+@keyframes pisca{0%,100%{opacity:1}50%{opacity:.2}}
+.pulsa{animation:pulsa 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulsa{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.35)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#141a45"/><stop offset="1" stop-color="#0a0e27"/></linearGradient>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c6cff" stop-opacity=".8"/><stop offset=".5" stop-color="#2b3274" stop-opacity=".6"/><stop offset="1" stop-color="#38bdf8" stop-opacity=".55"/></linearGradient>
+<radialGradient id="brilho" cx="1" cy="0" r="1"><stop offset="0" stop-color="#7c6cff" stop-opacity=".28"/><stop offset="1" stop-color="#7c6cff" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="480" height="168" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="480" height="168" fill="url(#bg)"/>
+<rect width="480" height="168" fill="url(#brilho)"/>
+<circle cx="344.3" cy="122.7" r="0.46" fill="#eef1ff" fill-opacity="0.13" class="st" style="animation-duration:3.31s;animation-delay:-4.44s"/>
+<circle cx="146.2" cy="143.4" r="0.70" fill="#ffd27a" fill-opacity="0.38"/>
+<circle cx="239.4" cy="66.5" r="0.45" fill="#c7d2fe" fill-opacity="0.32" class="st" style="animation-duration:4.12s;animation-delay:-4.67s"/>
+<circle cx="4.3" cy="1.3" r="0.35" fill="#c7d2fe" fill-opacity="0.53" class="st" style="animation-duration:4.80s;animation-delay:-5.82s"/>
+<circle cx="393.5" cy="53.7" r="0.70" fill="#c7d2fe" fill-opacity="0.33" class="st" style="animation-duration:4.04s;animation-delay:-1.68s"/>
+<circle cx="100" cy="132.5" r="0.35" fill="#eef1ff" fill-opacity="0.24" class="st" style="animation-duration:2.98s;animation-delay:-5.76s"/>
+<circle cx="136.5" cy="104.5" r="0.61" fill="#c7d2fe" fill-opacity="0.24" class="st" style="animation-duration:5.85s;animation-delay:-3.25s"/>
+<circle cx="100.5" cy="94.2" r="0.42" fill="#ffd27a" fill-opacity="0.18" class="st" style="animation-duration:4.11s;animation-delay:-3.90s"/>
+<circle cx="76.9" cy="22.1" r="0.70" fill="#eef1ff" fill-opacity="0.22"/>
+<circle cx="416.2" cy="135.9" r="0.44" fill="#eef1ff" fill-opacity="0.24"/>
+<circle cx="445.6" cy="19.9" r="1.21" fill="#eef1ff" fill-opacity="0.88" class="st" style="animation-duration:6.42s;animation-delay:-5.02s"/>
+<circle cx="444.4" cy="69.7" r="0.54" fill="#eef1ff" fill-opacity="0.16" class="st" style="animation-duration:5.34s;animation-delay:-5.07s"/>
+<circle cx="468.4" cy="113.7" r="1.00" fill="#c7d2fe" fill-opacity="0.66" class="st" style="animation-duration:3.34s;animation-delay:-3.16s"/>
+<circle cx="44" cy="121.3" r="0.47" fill="#eef1ff" fill-opacity="0.25"/>
+<circle cx="143" cy="28.8" r="0.70" fill="#eef1ff" fill-opacity="0.15"/>
+<circle cx="231.8" cy="158.9" r="0.35" fill="#c7d2fe" fill-opacity="0.87"/>
+<circle cx="436.4" cy="158.5" r="0.42" fill="#eef1ff" fill-opacity="0.42"/>
+<circle cx="122.6" cy="167.1" r="0.35" fill="#eef1ff" fill-opacity="0.59"/>
+<circle cx="354.4" cy="96.9" r="0.60" fill="#eef1ff" fill-opacity="0.16" class="st" style="animation-duration:6.04s;animation-delay:-0.24s"/>
+<circle cx="351.4" cy="37.6" r="0.35" fill="#eef1ff" fill-opacity="0.14"/>
+<circle cx="240.6" cy="124.9" r="0.35" fill="#eef1ff" fill-opacity="0.35"/>
+</g>
+<rect x=".75" y=".75" width="478.5" height="166.5" rx="17.5" fill="none" stroke="url(#bd)" stroke-width="1.5"/>
+<path d="M36 37 Q37.5 42.5 43 44 Q37.5 45.5 36 51 Q34.5 45.5 29 44 Q34.5 42.5 36 37Z" fill="#ffd27a" class="pulsa"/>
+<text x="52" y="51" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#eef1ff">Imagem e 3D</text>
+<rect x="28" y="82" width="67.6" height="26" rx="13" fill="#7c6cff" fill-opacity=".14" stroke="#7c6cff" stroke-opacity=".45"/><text x="61.8" y="99.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#c7d2fe">OpenCV</text>
+<rect x="103.6" y="82" width="75.2" height="26" rx="13" fill="#7c6cff" fill-opacity=".14" stroke="#7c6cff" stroke-opacity=".45"/><text x="141.2" y="99.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#c7d2fe">PyTorch</text>
+<rect x="186.8" y="82" width="67.6" height="26" rx="13" fill="#7c6cff" fill-opacity=".14" stroke="#7c6cff" stroke-opacity=".45"/><text x="220.6" y="99.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#c7d2fe">Open3D</text>
+<rect x="262.4" y="82" width="90.4" height="26" rx="13" fill="#7c6cff" fill-opacity=".14" stroke="#7c6cff" stroke-opacity=".45"/><text x="307.6" y="99.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#c7d2fe">Metashape</text>
+<rect x="360.8" y="82" width="44.8" height="26" rx="13" fill="#7c6cff" fill-opacity=".14" stroke="#7c6cff" stroke-opacity=".45"/><text x="383.2" y="99.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#c7d2fe">MVS</text>
+<rect x="28" y="118" width="52.4" height="26" rx="13" fill="#7c6cff" fill-opacity=".14" stroke="#7c6cff" stroke-opacity=".45"/><text x="54.2" y="135.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#c7d2fe">NeRF</text>
+<rect x="88.4" y="118" width="158.8" height="26" rx="13" fill="#7c6cff" fill-opacity=".14" stroke="#7c6cff" stroke-opacity=".45"/><text x="167.8" y="135.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#c7d2fe">Gaussian Splatting</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="168" viewBox="0 0 480 168" role="img" aria-label="Desempenho e gráficos: C++, CUDA, Unreal Engine 5, Three.js">
+<title>Desempenho e gráficos: C++, CUDA, Unreal Engine 5, Three.js</title>
+<style>
+.st{animation:pisca 4s ease-in-out infinite}
+@keyframes pisca{0%,100%{opacity:1}50%{opacity:.2}}
+.pulsa{animation:pulsa 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulsa{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.35)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#141a45"/><stop offset="1" stop-color="#0a0e27"/></linearGradient>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c6cff" stop-opacity=".8"/><stop offset=".5" stop-color="#2b3274" stop-opacity=".6"/><stop offset="1" stop-color="#38bdf8" stop-opacity=".55"/></linearGradient>
+<radialGradient id="brilho" cx="1" cy="0" r="1"><stop offset="0" stop-color="#7c6cff" stop-opacity=".28"/><stop offset="1" stop-color="#7c6cff" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="480" height="168" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="480" height="168" fill="url(#bg)"/>
+<rect width="480" height="168" fill="url(#brilho)"/>
+<circle cx="113.4" cy="126.2" r="0.60" fill="#c7d2fe" fill-opacity="0.23"/>
+<circle cx="90.8" cy="164.1" r="0.81" fill="#eef1ff" fill-opacity="0.85"/>
+<circle cx="4.5" cy="133" r="0.91" fill="#eef1ff" fill-opacity="0.72" class="st" style="animation-duration:4.85s;animation-delay:-1.92s"/>
+<circle cx="302" cy="22.6" r="0.38" fill="#c7d2fe" fill-opacity="0.14" class="st" style="animation-duration:4.23s;animation-delay:-4.43s"/>
+<circle cx="358.9" cy="56.7" r="0.37" fill="#eef1ff" fill-opacity="0.13"/>
+<circle cx="364" cy="142.1" r="0.53" fill="#eef1ff" fill-opacity="0.31" class="st" style="animation-duration:6.39s;animation-delay:-3.63s"/>
+<circle cx="219.2" cy="152.7" r="0.70" fill="#eef1ff" fill-opacity="0.18"/>
+<circle cx="331.2" cy="16.9" r="0.39" fill="#eef1ff" fill-opacity="0.62" class="st" style="animation-duration:4.78s;animation-delay:-0.88s"/>
+<circle cx="61.5" cy="148.1" r="0.70" fill="#eef1ff" fill-opacity="0.20"/>
+<circle cx="263.6" cy="14.3" r="0.64" fill="#eef1ff" fill-opacity="0.85" class="st" style="animation-duration:5.91s;animation-delay:-3.94s"/>
+<circle cx="156.7" cy="157.3" r="1.31" fill="#c7d2fe" fill-opacity="0.62" class="st" style="animation-duration:6.20s;animation-delay:-5.95s"/>
+<circle cx="469.6" cy="62.1" r="0.60" fill="#eef1ff" fill-opacity="0.44" class="st" style="animation-duration:4.30s;animation-delay:-0.28s"/>
+<circle cx="316.1" cy="71.1" r="0.56" fill="#c7d2fe" fill-opacity="0.17"/>
+<circle cx="233.8" cy="67.7" r="0.70" fill="#c7d2fe" fill-opacity="0.17" class="st" style="animation-duration:4.70s;animation-delay:-4.88s"/>
+<circle cx="92.4" cy="141.7" r="0.70" fill="#ffd27a" fill-opacity="0.30" class="st" style="animation-duration:2.87s;animation-delay:-0.10s"/>
+<circle cx="354.3" cy="34.1" r="0.70" fill="#eef1ff" fill-opacity="0.39" class="st" style="animation-duration:4.26s;animation-delay:-3.73s"/>
+<circle cx="155.5" cy="119.8" r="0.41" fill="#ffd27a" fill-opacity="0.16" class="st" style="animation-duration:2.95s;animation-delay:-1.42s"/>
+<circle cx="298.3" cy="25.9" r="0.70" fill="#ffd27a" fill-opacity="0.28" class="st" style="animation-duration:3.21s;animation-delay:-1.23s"/>
+<circle cx="431.2" cy="165.8" r="0.35" fill="#c7d2fe" fill-opacity="0.70" class="st" style="animation-duration:3.07s;animation-delay:-5.27s"/>
+<circle cx="240.4" cy="153.2" r="0.40" fill="#eef1ff" fill-opacity="0.21" class="st" style="animation-duration:4.18s;animation-delay:-3.39s"/>
+<circle cx="458.3" cy="95" r="0.40" fill="#eef1ff" fill-opacity="0.29" class="st" style="animation-duration:4.09s;animation-delay:-4.49s"/>
+</g>
+<rect x=".75" y=".75" width="478.5" height="166.5" rx="17.5" fill="none" stroke="url(#bd)" stroke-width="1.5"/>
+<path d="M36 37 Q37.5 42.5 43 44 Q37.5 45.5 36 51 Q34.5 45.5 29 44 Q34.5 42.5 36 37Z" fill="#ffd27a" class="pulsa"/>
+<text x="52" y="51" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#eef1ff">Desempenho e gráficos</text>
+<rect x="28" y="82" width="44.8" height="26" rx="13" fill="#7c6cff" fill-opacity=".14" stroke="#7c6cff" stroke-opacity=".45"/><text x="50.4" y="99.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#c7d2fe">C++</text>
+<rect x="80.8" y="82" width="52.4" height="26" rx="13" fill="#7c6cff" fill-opacity=".14" stroke="#7c6cff" stroke-opacity=".45"/><text x="107" y="99.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#c7d2fe">CUDA</text>
+<rect x="141.2" y="82" width="136" height="26" rx="13" fill="#7c6cff" fill-opacity=".14" stroke="#7c6cff" stroke-opacity=".45"/><text x="209.2" y="99.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#c7d2fe">Unreal Engine 5</text>
+<rect x="285.2" y="82" width="82.8" height="26" rx="13" fill="#7c6cff" fill-opacity=".14" stroke="#7c6cff" stroke-opacity=".45"/><text x="326.6" y="99.5" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#c7d2fe">Three.js</text>
+</svg>
